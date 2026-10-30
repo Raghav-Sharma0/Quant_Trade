@@ -59,7 +59,7 @@ jobs:
         working-directory: 'Quant_Trade/deployment/cloudflare'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: 'e72744b2d9ac00256215b43730fa41d6'
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
             echo "::warning title=Cloudflare deploy skipped::Secret CLOUDFLARE_API_TOKEN is not set. Add it in GitHub: Settings > Secrets and variables > Actions > New repository secret."

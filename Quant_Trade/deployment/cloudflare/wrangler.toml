@@ -1,7 +1,7 @@
 name = "quanttrade-edge-backend"
 main = "worker.js"
 compatibility_date = "2024-01-01"
-account_id = "e72744b2d9ac00256215b43730fa41d6"
+# account_id is loaded dynamically from CLOUDFLARE_ACCOUNT_ID environment variable
 
 
 # Production route triggers (uncomment when domain is attached in Cloudflare)
